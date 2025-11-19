@@ -1,15 +1,13 @@
 apply plugin: 'com.android.application'
 apply plugin: 'kotlin-android'
-apply plugin: 'kotlin-android-extensions'
 
 android {
-  compileSdkVersion 30
-  buildToolsVersion "30.0.1"
+  compileSdk 34
 
   defaultConfig {
     applicationId "com.commonsware.android.r.embed.client"
-    minSdkVersion 30
-    targetSdkVersion 30
+    minSdkVersion 34
+    targetSdkVersion 34
     versionCode 1
     versionName "1.0"
   }
@@ -42,7 +40,6 @@ dependencies {
   implementation "androidx.constraintlayout:constraintlayout:$constraintlayout_version"
   implementation "androidx.lifecycle:lifecycle-livedata-ktx:$lifecycle_version"
   implementation "androidx.lifecycle:lifecycle-viewmodel-ktx:$lifecycle_version"
-  implementation "org.koin:koin-core:$koin_version"
-  implementation "org.koin:koin-android:$koin_version"
-  implementation "org.koin:koin-androidx-viewmodel:$koin_version"
+  implementation "io.insert-koin:koin-core:$koin_version"
+  implementation "io.insert-koin:koin-android:$koin_version"
 }
